@@ -33,7 +33,7 @@ export const team: TeamMember[] = [
     name: "Sarah Dunavant",
     role: "Business Manager",
     generation: "Second",
-    bio: "Sarah joined the company in 1999 and modernized the business side of the operation, bringing Dunavant Engineering's administrative systems into the computer age. She serves as Business Manager and President of Dunavant Enterprises, handling the day-to-day business operations that keep projects running smoothly.",
+    bio: "Sarah joined the company in 1999 and modernized the business side of the operation, bringing Dunavant Engineering's administrative systems into the computer age. She serves as Business Manager handling the day-to-day business operations that keep projects running smoothly.",
   },
   {
     id: "jackson-dunavant",
